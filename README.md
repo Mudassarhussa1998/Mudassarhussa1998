@@ -7,6 +7,40 @@ Computer Science undergraduate at **Air University, Islamabad, Pakistan (2023–
 I work across Full-Stack Development and Artificial Intelligence, with a growing focus on Agentic AI, Large Language Models, Retrieval-Augmented Generation, and Computer Vision.
 
 ---
+## Currently Learning & Exploring
+
+- Advanced Agentic AI architectures.
+- Multi-agent systems and AI automation.
+- Computer Vision and video understanding.
+- Advanced RAG pipelines.
+- Machine Learning and AI research.
+- Cybersecurity and secure software development.
+
+---
+
+## GitHub Statistics
+
+![Mudassar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mudassarhussa1998&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mudassarhussa1998&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Mudassarhussa1998&theme=tokyonight&hide_border=true)
+
+---
+
+## Connect With Me
+
+- GitHub: [Mudassarhussa1998](https://github.com/Mudassarhussa1998)
+
+---
+
+## Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/Mudassarhussa1998/Mudassarhussa1998/output/github-contribution-grid-snake.svg)
+
+---
+
+**Building intelligent solutions through code, research and innovation.**
 
 ## About Me
 
@@ -97,38 +131,3 @@ Building modern web applications with responsive interfaces, backend services an
 **Tech Stack:** React, Next.js, Django, Flask, Node.js, MongoDB, PostgreSQL.
 
 ---
-
-## Currently Learning & Exploring
-
-- Advanced Agentic AI architectures.
-- Multi-agent systems and AI automation.
-- Computer Vision and video understanding.
-- Advanced RAG pipelines.
-- Machine Learning and AI research.
-- Cybersecurity and secure software development.
-
----
-
-## GitHub Statistics
-
-![Mudassar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mudassarhussa1998&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mudassarhussa1998&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Mudassarhussa1998&theme=tokyonight&hide_border=true)
-
----
-
-## Connect With Me
-
-- GitHub: [Mudassarhussa1998](https://github.com/Mudassarhussa1998)
-
----
-
-## Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/Mudassarhussa1998/Mudassarhussa1998/output/github-contribution-grid-snake.svg)
-
----
-
-**Building intelligent solutions through code, research and innovation.**
