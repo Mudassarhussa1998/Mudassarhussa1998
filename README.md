@@ -144,9 +144,8 @@ Building modern web applications with responsive interfaces, backend services an
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Mudassarhussa1998&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
 
-## Current Focus
+## Development Goals
 
-- Building Agentic AI applications.
-- Exploring Computer Vision and AI-powered surveillance.
-- Developing full-stack web applications.
-- Learning and contributing to open-source projects.
+- Build practical AI-powered applications.
+- Contribute to open-source software.
+- Improve software engineering and system design skills.
