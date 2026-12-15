@@ -10,12 +10,12 @@ My interests lie at the intersection of **Artificial Intelligence, Computer Visi
 
 ## About Me
 
-- BS Computer Science — Air University Islamabad (2023–2027)
-- Exploring Agentic AI, LLMs, RAG and AI-powered automation.
-- Working on Computer Vision and intelligent video surveillance.
-- Building full-stack applications using modern web technologies.
-- Interested in AI research, Computer Vision and Cybersecurity.
-- Always learning, experimenting and building.
+- 🎓 BS Computer Science — Air University Islamabad (2023–2027)
+- 🤖 Exploring Agentic AI, LLMs, RAG and AI-powered automation.
+- 👁️ Working on Computer Vision and intelligent video surveillance.
+- 💻 Building full-stack applications using modern web technologies.
+- 🔬 Interested in AI research, Computer Vision and Cybersecurity.
+- 🌱 Always learning, experimenting and building.
 
 ---
 
