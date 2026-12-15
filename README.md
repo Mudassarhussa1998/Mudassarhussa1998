@@ -133,3 +133,6 @@ Building modern web applications with responsive interfaces, backend services an
 **Tech Stack:** React, Next.js, Django, Flask, Node.js, MongoDB, PostgreSQL.
 
 ---
+
+![Profile Views](https://komarev.com/ghpvc/?username=Mudassarhussa1998&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
+
