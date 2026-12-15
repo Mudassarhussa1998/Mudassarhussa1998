@@ -7,14 +7,10 @@ Computer Science undergraduate at **Air University, Islamabad, Pakistan (2023–
 I work across Full-Stack Development and Artificial Intelligence, with a growing focus on Agentic AI, Large Language Models, Retrieval-Augmented Generation, and Computer Vision.
 
 ---
-## Currently Learning & Exploring
 
-- Advanced Agentic AI architectures.
-- Multi-agent systems and AI automation.
-- Computer Vision and video understanding.
-- Advanced RAG pipelines.
-- Machine Learning and AI research.
-- Cybersecurity and secure software development.
+## Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/Mudassarhussa1998/Mudassarhussa1998/output/github-contribution-grid-snake.svg)
 
 ---
 
@@ -34,13 +30,19 @@ I work across Full-Stack Development and Artificial Intelligence, with a growing
 
 ---
 
-## Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/Mudassarhussa1998/Mudassarhussa1998/output/github-contribution-grid-snake.svg)
-
----
 
 **Building intelligent solutions through code, research and innovation.**
+
+
+---
+## Currently Learning & Exploring
+
+- Advanced Agentic AI architectures.
+- Multi-agent systems and AI automation.
+- Computer Vision and video understanding.
+- Advanced RAG pipelines.
+- Machine Learning and AI research.
+- Cybersecurity and secure software development.
 
 ## About Me
 
