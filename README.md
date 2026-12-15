@@ -125,4 +125,10 @@ Building modern web applications with responsive interfaces, backend services an
 
 ---
 
+## Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/Mudassarhussa1998/Mudassarhussa1998/output/github-contribution-grid-snake.svg)
+
+---
+
 **Building intelligent solutions through code, research and innovation.**
