@@ -14,6 +14,14 @@ I work across Full-Stack Development and Artificial Intelligence, with a growing
 
 ---
 
+
+## GitHub Trophies
+
+[![GitHub Trophies](https://gitshine.com/trophy?username=Mudassarhussa1998&theme=tokyonight&column=6)](https://gitshine.com/)
+
+
+---
+
 ## GitHub Statistics
 
 ![Mudassar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mudassarhussa1998&show_icons=true&theme=tokyonight&hide_border=true)
